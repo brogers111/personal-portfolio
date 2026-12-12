@@ -60,6 +60,12 @@ function Contact() {
       href: "tel:+15075086725"
     },
     {
+      label: "Resume",
+      value: "PDF",
+      href: "/brandon-rogers-resume.pdf",
+      isExternal: true
+    },
+    {
       label: "GitHub",
       value: "",
       href: "https://github.com/brogers111",
@@ -79,6 +85,9 @@ function Contact() {
         <p className="font-dongle text-3xl text-gray-300">HERE'S MY</p>
         <h1 className="font-bluffolk text-6xl md:text-8xl whitespace-nowrap text-gray-600">CONTACT</h1>
         <p className="text-left pl-40 md:pl-80 font-dongle text-3xl text-gray-300">INFORMATION</p>
+        <p className="pt-10 max-w-[720px] font-dongle text-2xl md:text-3xl leading-none text-gray-400">
+          Open to <span className="text-gray-600">Director of Growth Marketing, Organic Growth, SEO, and AEO/GEO</span> roles, remote or in the Denver area. The fastest way to reach me is email.
+        </p>
       </div>
       <div className='flex flex-col items-center text-center mx-8 md:mx-80 pt-20 md:pt-0'>
         {contacts.map((contact, index) => (

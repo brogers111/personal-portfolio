@@ -8,7 +8,7 @@ import { resolve } from 'node:path'
 const clientPages = {
   main: resolve(__dirname, 'index.html'),
   resume: resolve(__dirname, 'resume/index.html'),
-  'technical-projects': resolve(__dirname, 'technical-projects/index.html'),
+  projects: resolve(__dirname, 'projects/index.html'),
   contact: resolve(__dirname, 'contact/index.html'),
   training: resolve(__dirname, 'training/index.html'),
   'not-found': resolve(__dirname, '404.html'),
@@ -22,7 +22,7 @@ const clientPages = {
 const ssrPages = {
   main: resolve(__dirname, 'src/entry-server/home.tsx'),
   resume: resolve(__dirname, 'src/entry-server/resume.tsx'),
-  'technical-projects': resolve(__dirname, 'src/entry-server/technical-projects.tsx'),
+  projects: resolve(__dirname, 'src/entry-server/projects.tsx'),
   contact: resolve(__dirname, 'src/entry-server/contact.tsx'),
   training: resolve(__dirname, 'src/entry-server/training.tsx'),
   'not-found': resolve(__dirname, 'src/entry-server/not-found.tsx'),

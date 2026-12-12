@@ -1,17 +1,15 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons'
+import { faArrowUpRightFromSquare, faDownload } from '@fortawesome/free-solid-svg-icons'
 
 // Logos
 import amsiveLogo from '../assets/logos/amsive-logo.png'
 import sbsLogo from '../assets/logos/sbs-logo.jpg'
-import ofcaLogo from '../assets/logos/ofca-logo.png'
-import inscriptionLogo from '../assets/logos/inscription-logo.png'
 import gsLogo from '../assets/logos/gs-logo.jpeg'
 import muLogo from '../assets/logos/mu-logo.png'
-import msuLogo from '../assets/logos/msu-logo.jpg'
 import tripletenLogo from '../assets/logos/tripleten-logo.jpg'
 import asijLogo from '../assets/logos/asij-logo.png'
 import turbotenantLogo from '../assets/logos/turbotenant-logo.png'
+import lvlsLogo from '../assets/logos/lvls-logo.svg'
 
 // Components
 const SectionHeading = ({ subtitle, title }: { subtitle: string; title: string }) => (
@@ -45,6 +43,8 @@ const ResumeItem = ({ logo, logoAlt, location, title, duration, dates, bullets }
   </div>
 );
 
+const summary = "Marketing and organic growth leader with 7+ years of experience across SEO, AEO/GEO, content, social, paid media partnership, and field events. I currently lead a team of six and own organic pipeline and CAC across eight brands, and previously bootstrapped and exited a consumer brand. I build AI workflows and automated reporting that let a lean team operate like a large one.";
+
 const Divider = () => <div className="border-b-2 border-gray-200 pt-10"></div>;
 
 // Data arrays
@@ -54,12 +54,17 @@ const experience = [
     logoAlt: "TurboTenant logo",
     location: "Denver, CO, USA (Hybrid)",
     title: "Senior SEO Manager",
-    duration: "4 mos",
+    duration: "9 mos",
     dates: "March, 2026 - Present",
     bullets: [
-      "Manages technical SEO across TurboTenant digital properties, including core web vitals, crawl optimization, structured data, and site architecture to maintain strong site health and search visibility.",
-      "Supports growth in organic traffic and signups by implementing SEO initiatives such as content optimization, SERP feature targeting (e.g., PAA, AI Overviews, video), and backlink coordination with internal teams and external partners.",
-      "Builds and maintains internal tools using software engineering skills to support SEO efforts at scale, including solutions for content creation and monitoring, core web vitals analysis, log file analysis, and tracking industry updates and search engine documentation."
+      "Own organic growth strategy and accountability for organic pipeline and CAC across 8 websites and a multi-brand portfolio. Set channel priorities that leadership approves rather than receives as a task list.",
+      "Lead a team of 6 (2 contractors, 2 content managers, 2 generalists covering social, product design, content updates, and dev management). Set direction, assign work, and develop the team in a fast-paced environment.",
+      "Influence budget allocation across copywriting, backlink acquisition, SEO tooling, and programmatic content, tying spend to signups, customers, and CAC.",
+      "Partner with our Paid Media Manager on 1,000+ pieces of creative and campaigns across Google Ads, Vibe, MNTN, and StackAdapt. Apply creative and funnel analysis to improve paid and organic performance together.",
+      "Present weekly performance reports to the VP of Marketing. Built Metabase queries and scheduled automations that report on search, AI visibility, and competitor pricing without ad hoc requests.",
+      "Work daily with 3 engineers and 2 data analysts to review staging before deploys, find root causes of tracking issues, and write technical tickets for developers to build from.",
+      "Direct content, social, and video programs (Reddit, YouTube, TikTok, LinkedIn) that grow community, trusted-voice authority, and AI-search visibility (GEO/AEO).",
+      "Built and deployed AI workflows used across the company for content briefs, performance tracking, keyword clustering, competitive analysis, technical issue monitoring, industry update alerts, and reporting."
     ]
   },
   {
@@ -71,34 +76,20 @@ const experience = [
     dates: "February, 2022 - February, 2026",
     bullets: [
       "Developed and executed 30+ effective search and local SEO campaigns, increasing organic traffic by 70% and conversions by 107% for clients in finance, senior living, healthcare, and self-storage industries within 12 months.",
-      "Utilized advanced SEO tools (Ahrefs, SEMrush, Screaming Frog, GSC, GTM, GA4, Ryte, BrightLocal, STAT) to conduct keyword research, track valued KPI’s, and deliver monthly reports to clients.",
+      "Utilized advanced SEO tools (Ahrefs, SEMrush, Screaming Frog, Google Search Console, Google Tag Manager, Google Analytics 4, Looker Studio, STAT) to conduct keyword research, track valued KPIs, and deliver monthly reports to clients.",
       "Collaborated with cross-functional teams to implement on-page and technical SEO strategies, improving website rankings, conversion rates, and user experience."
     ]
   },
   {
-    logo: ofcaLogo,
-    logoAlt: "Oregon Fire Chiefs Association logo",
-    location: "Denver, CO, USA (Remote)",
-    title: "Software Engineer (Internship)",
-    duration: "4 mos",
-    dates: "May, 2025 - August, 2025",
+    logo: lvlsLogo,
+    logoAlt: "LVLS Sportswear logo",
+    location: "Remote",
+    title: "Founder",
+    duration: "4 yrs 11 mos",
+    dates: "October, 2019 - August, 2024",
     bullets: [
-      "Built responsive React components styled with Tailwind CSS and Ant Design, following a Figma design file to ensure UI consistency and accessibility across user roles and authenticated vs. non-authenticated screens.",
-      "Integrated GraphQL and Apollo Client to manage frontend data queries and mutations, while using Keystone to structure and interact with the backend database.",
-      "Collaborated with OFCA developers and stakeholders via Jira, Discord, Zoom, and GitHub with a team of 12+ developers, using agile sprints to deliver scalable, maintainable features that improved workflow efficiency and user experience."
-    ]
-  },
-  {
-    logo: inscriptionLogo,
-    logoAlt: "Inscription logo",
-    location: "Lakewood, CO, USA (Remote)",
-    title: "Frontend Developer",
-    duration: "1 yr 6 mos",
-    dates: "February, 2024 - July, 2025",
-    bullets: [
-      "Led a team of 3 engineers to develop a desktop and mobile application, built in VueJS, designed to allow entrepreneurs to seamlessly document their business journey and receive data and insights based on their entries.",
-      "Data summarization and analysis using OpenAI API (GPT-4o), Perplexity AI API, GraphQL, and Deepgram (speech-to-text). Data collection using Twilio and ElevenLabs.",
-      "User authentication and data storage with AWS and Neon."
+      "Bootstrapped the LVLS Sportswear brand, handling product design & development, social media strategy & content creation, influencer management, organic digital marketing, business development, paid media (Snapchat & Meta Ads Manager), events, product patents, and web design & development.",
+      "Successfully exited the business in 2024, selling to Halifax West (PE firm based in Los Angeles, California)."
     ]
   },
   {
@@ -130,18 +121,6 @@ const experience = [
 ];
 
 const education = [
-  {
-    logo: msuLogo,
-    logoAlt: "Metropolitan State University logo",
-    location: "Metropolitan State University of Denver - Denver, CO, USA",
-    title: "Bachelor of Science - Mechanical Engineering",
-    duration: "",
-    dates: "August, 2024 - May, 2028",
-    bullets: [
-      "Coursework includes technical programming, materials science, robotics/mechatronics, computer aided design (AutoCAD, OnShape, Solidworks), calculus, physics, quality assurance, and geometric dimensioning & tolerancing.",
-      "Current GPA: 4.00"
-    ]
-  },
   {
     logo: tripletenLogo,
     logoAlt: "TripleTen logo",
@@ -191,8 +170,11 @@ export default function Resume() {
           </div>
           <div className='pl-28'>
             <p className="font-dongle text-2xl leading-none text-gray-400">
-              Full-stack developer and SEO Specialist with 6 years of experience, a bachelor’s degree in marketing, a successful bootstrapped business exit, and currently pursuing a second degree in mechanical engineering.
+              {summary}
             </p>
+            <a href="/brandon-rogers-resume.pdf" target="_blank" rel='noopener noreferrer' className="pt-6 pr-4 font-dongle text-2xl text-gray-600 cursor-pointer-custom inline-flex items-baseline gap-1">
+              Download Resume (PDF) <FontAwesomeIcon className='size-[0.6rem]' icon={faDownload} />
+            </a>
             <a href="https://www.linkedin.com/in/brandonerogers/" target="_blank" rel='noopener noreferrer' className="pt-6 font-dongle text-2xl text-gray-400 cursor-pointer-custom inline-flex items-baseline gap-1">
               LinkedIn <FontAwesomeIcon className='size-[0.6rem]' icon={faArrowUpRightFromSquare} />
             </a>
@@ -225,6 +207,9 @@ export default function Resume() {
       <div className='md:hidden px-4 py-4'>
         <SectionHeading subtitle="REVIEW MY" title="CAREER" />
         <div className='text-right'>
+          <a href="/brandon-rogers-resume.pdf" target="_blank" rel='noopener noreferrer' className="pr-4 font-dongle text-2xl text-gray-600 cursor-pointer-custom inline-flex items-baseline gap-1">
+            Resume PDF <FontAwesomeIcon className='size-[0.6rem]' icon={faDownload} />
+          </a>
           <a href="https://www.linkedin.com/in/brandonerogers/" target="_blank" rel='noopener noreferrer' className="font-dongle text-2xl text-gray-600 cursor-pointer-custom inline-flex items-baseline gap-1">
             LinkedIn <FontAwesomeIcon className='size-[0.6rem]' icon={faArrowUpRightFromSquare} />
           </a>
@@ -232,7 +217,7 @@ export default function Resume() {
             GitHub <FontAwesomeIcon className='size-[0.6rem]' icon={faArrowUpRightFromSquare} />
           </a>
           <p className="font-dongle text-left text-2xl leading-none text-gray-400 pt-4">
-            Full-stack developer and SEO Specialist with 6 years of experience, a bachelor’s degree in marketing, a successful bootstrapped business exit, and currently pursuing a second degree in mechanical engineering.
+            {summary}
           </p>
         </div>
 

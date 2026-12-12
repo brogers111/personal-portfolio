@@ -1,3 +1,7 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/technical-projects", "destination": "/projects", "permanent": true },
+    { "source": "/technical-projects/", "destination": "/projects", "permanent": true }
+  ]
 }

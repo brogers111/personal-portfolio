@@ -10,7 +10,7 @@ const root = join(__dirname, '..')
 const pages = [
   { entry: 'main.js', html: 'index.html' },
   { entry: 'resume.js', html: 'resume/index.html' },
-  { entry: 'technical-projects.js', html: 'technical-projects/index.html' },
+  { entry: 'projects.js', html: 'projects/index.html' },
   { entry: 'contact.js', html: 'contact/index.html' },
   { entry: 'training.js', html: 'training/index.html' },
   { entry: 'not-found.js', html: '404.html' },
