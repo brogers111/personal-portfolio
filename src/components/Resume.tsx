@@ -43,7 +43,7 @@ const ResumeItem = ({ logo, logoAlt, location, title, duration, dates, bullets }
   </div>
 );
 
-const summary = "Marketing and organic growth leader with 7+ years of experience across SEO, AEO/GEO, content, social, paid media partnership, and field events. I currently lead a team of six and own organic pipeline and CAC across eight brands, and previously bootstrapped and exited a consumer brand. I build AI workflows and automated reporting that let a lean team operate like a large one.";
+const summary = "Marketing and organic growth leader with 8+ years of experience across SEO, AEO/GEO, content, social, paid media partnership, and field events. I currently lead a team of six and own organic pipeline and CAC across eight brands, and previously bootstrapped and exited a consumer brand. I build AI workflows and automated reporting that let a lean team operate like a large one.";
 
 const Divider = () => <div className="border-b-2 border-gray-200 pt-10"></div>;
 

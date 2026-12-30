@@ -14,7 +14,7 @@ const expertise = [
 ];
 
 const stats = [
-  { value: "7+", label: "years in marketing & growth" },
+  { value: "8+", label: "years in marketing & growth" },
   { value: "8", label: "brands owned in organic strategy" },
   { value: "6", label: "person team led" },
   { value: "+245%", label: "rankings after Rentler.com relaunch" },
@@ -23,7 +23,7 @@ const stats = [
 
 const tagline = (
   <>
-    Marketing & organic growth leader with <span className="text-gray-600">7+ years</span> of experience across SEO, AEO/GEO, demand generation, and founder-led growth.
+    Marketing & organic growth leader with <span className="text-gray-600">8+ years</span> of experience across SEO, AEO/GEO, demand generation, and founder-led growth.
   </>
 );
 
